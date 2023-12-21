@@ -3,7 +3,7 @@ Welcome to the G00396372DATAREPPROJECT wiki!
 Guiness World Record App - Made by Kyle Keenan.
 
 Features a login page at the start, must login or register to continue. All users are saved to Mongo DB with encrypted passwords.
-You are unable to access any other pages of the website until login/register are completed due to private routing.
+You are unable to access any other pages of the website until login/register are completed due to private routing. If you would like to user an existing user login: user: kkeenan16@gmail.com pass: kyle12345
 ![image](https://github.com/KyleKeenanGMIT/G00396372DATAREPPROJECT/assets/80960555/d528df7a-3214-4da8-a284-375956eb063f)
 
 
